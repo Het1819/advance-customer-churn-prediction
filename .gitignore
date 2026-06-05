@@ -4,3 +4,4 @@ venv
 
 artifacts
 logs
+.env
