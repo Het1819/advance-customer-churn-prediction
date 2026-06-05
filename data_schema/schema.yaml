@@ -1,0 +1,41 @@
+columns:
+  customer_id: object
+  signup_date: object
+  age: int64
+  gender: object
+  annual_income: float64
+  education: object
+  marital_status: object
+  dependents: int64
+  tenure: int64
+  contract: object
+  payment_method: object
+  paperless_billing: object
+  senior_citizen: int64
+  monthlycharges: float64
+  totalcharges: float64
+  num_services: int64
+  has_phone_service: object
+  has_internet_service: object
+  has_online_security: object
+  has_online_backup: object
+  has_device_protection: object
+  has_tech_support: object
+  has_streaming_tv: object
+  has_streaming_movies: object
+  customer_satisfaction: int64
+  num_complaints: int64
+  num_service_calls: int64
+  late_payments: int64
+  avg_monthly_gb: float64
+  days_since_last_interaction: int64
+  credit_score: int64
+  churn: int64
+
+target_column: churn
+
+drop_columns:
+  - customer_id
+
+date_columns:
+  - signup_date
